@@ -1,0 +1,559 @@
+{
+ "guests": [
+  {
+   "name": "奶盖",
+   "trait": "热心分点心",
+   "kind": 1,
+   "height": 0.605,
+   "speed": 0.926,
+   "start": "fridge",
+   "favorite": [
+    "fridge",
+    "table",
+    "bread",
+    "cook",
+    "cushion",
+    "tea"
+   ],
+   "hobby": "sit",
+   "initiative": 0.94,
+   "interval": [
+    52,
+    108
+   ],
+   "traits": {
+    "mood": 66,
+    "energy": 73,
+    "fullness": 41,
+    "toilet": 12,
+    "boredom": 28.42,
+    "loneliness": 12,
+    "security": 81,
+    "mischief": 48,
+    "curiosity": 55,
+    "maternal": 69,
+    "owner_affection": 84,
+    "childlike": 0,
+    "stress": 14
+   }
+  },
+  {
+   "name": "星屑",
+   "trait": "爱数星光",
+   "kind": 2,
+   "height": 0.572,
+   "speed": 1.025,
+   "start": "stars",
+   "favorite": [
+    "stars",
+    "window",
+    "bench",
+    "books",
+    "mirror",
+    "quiet"
+   ],
+   "hobby": "window",
+   "initiative": 0.8,
+   "interval": [
+    62,
+    122
+   ],
+   "traits": {
+    "mood": 79,
+    "energy": 80,
+    "fullness": 71,
+    "toilet": 19,
+    "boredom": 24.52,
+    "loneliness": 28,
+    "security": 71,
+    "mischief": 35,
+    "curiosity": 98,
+    "maternal": 39,
+    "owner_affection": 75,
+    "childlike": 0,
+    "stress": 15
+   }
+  },
+  {
+   "name": "泡芙",
+   "trait": "爱玩捉迷藏",
+   "kind": 0,
+   "height": 0.534,
+   "speed": 1.139,
+   "start": "screen",
+   "favorite": [
+    "screen",
+    "play",
+    "toys",
+    "gamehall",
+    "meet",
+    "whale"
+   ],
+   "hobby": "game",
+   "initiative": 1.09,
+   "interval": [
+    41,
+    94
+   ],
+   "traits": {
+    "mood": 68,
+    "energy": 87,
+    "fullness": 62,
+    "toilet": 26,
+    "boredom": 32.58,
+    "loneliness": 25,
+    "security": 88,
+    "mischief": 89,
+    "curiosity": 84,
+    "maternal": 48,
+    "owner_affection": 87,
+    "childlike": 0,
+    "stress": 13
+   }
+  },
+  {
+   "name": "小满",
+   "trait": "怕生爱跟随",
+   "kind": 3,
+   "height": 0.385,
+   "speed": 0.837,
+   "start": "quietplay",
+   "favorite": [
+    "quietplay",
+    "nurse",
+    "stars",
+    "cushion",
+    "rug",
+    "bench"
+   ],
+   "hobby": "care",
+   "initiative": 0.54,
+   "interval": [
+    81,
+    147
+   ],
+   "traits": {
+    "mood": 81,
+    "energy": 94,
+    "fullness": 63,
+    "toilet": 33,
+    "boredom": 17.240000000000002,
+    "loneliness": 53,
+    "security": 39,
+    "mischief": 14,
+    "curiosity": 62,
+    "maternal": 0,
+    "owner_affection": 93,
+    "childlike": 87,
+    "stress": 20
+   }
+  },
+  {
+   "name": "青瓷",
+   "trait": "做事有条理",
+   "kind": 2,
+   "height": 0.645,
+   "speed": 0.949,
+   "start": "wardrobe",
+   "favorite": [
+    "wardrobe",
+    "quiet",
+    "notes",
+    "study",
+    "dress",
+    "mirror"
+   ],
+   "hobby": "write",
+   "initiative": 0.71,
+   "interval": [
+    69,
+    131
+   ],
+   "traits": {
+    "mood": 70,
+    "energy": 77,
+    "fullness": 68,
+    "toilet": 14,
+    "boredom": 21.92,
+    "loneliness": 22,
+    "security": 86,
+    "mischief": 18,
+    "curiosity": 75,
+    "maternal": 62,
+    "owner_affection": 65,
+    "childlike": 0,
+    "stress": 13
+   }
+  },
+  {
+   "name": "芋圆",
+   "trait": "擅长哄幼鱼",
+   "kind": 1,
+   "height": 0.566,
+   "speed": 0.864,
+   "start": "nurse",
+   "favorite": [
+    "nurse",
+    "quietplay",
+    "cushion",
+    "small",
+    "stars",
+    "tea"
+   ],
+   "hobby": "care",
+   "initiative": 0.67,
+   "interval": [
+    72,
+    134
+   ],
+   "traits": {
+    "mood": 83,
+    "energy": 84,
+    "fullness": 78,
+    "toilet": 21,
+    "boredom": 20.880000000000003,
+    "loneliness": 12,
+    "security": 85,
+    "mischief": 32,
+    "curiosity": 59,
+    "maternal": 96,
+    "owner_affection": 80,
+    "childlike": 0,
+    "stress": 13
+   }
+  },
+  {
+   "name": "小贝",
+   "trait": "爱追小鲸鱼",
+   "kind": 3,
+   "height": 0.416,
+   "speed": 1.053,
+   "start": "whale",
+   "favorite": [
+    "whale",
+    "toys",
+    "play",
+    "read",
+    "bench",
+    "quietplay"
+   ],
+   "hobby": "game",
+   "initiative": 0.74,
+   "interval": [
+    66,
+    127
+   ],
+   "traits": {
+    "mood": 72,
+    "energy": 91,
+    "fullness": 59,
+    "toilet": 28,
+    "boredom": 22.96,
+    "loneliness": 22,
+    "security": 72,
+    "mischief": 48,
+    "curiosity": 93,
+    "maternal": 0,
+    "owner_affection": 86,
+    "childlike": 87,
+    "stress": 15
+   }
+  },
+  {
+   "name": "桃酥",
+   "trait": "喜欢钻厨房",
+   "kind": 0,
+   "height": 0.577,
+   "speed": 0.986,
+   "start": "cook",
+   "favorite": [
+    "cook",
+    "bread",
+    "fridge",
+    "table",
+    "read",
+    "dress"
+   ],
+   "hobby": "sit",
+   "initiative": 1.06,
+   "interval": [
+    43,
+    98
+   ],
+   "traits": {
+    "mood": 85,
+    "energy": 74,
+    "fullness": 38,
+    "toilet": 35,
+    "boredom": 31.54,
+    "loneliness": 31,
+    "security": 81,
+    "mischief": 45,
+    "curiosity": 77,
+    "maternal": 83,
+    "owner_affection": 78,
+    "childlike": 0,
+    "stress": 14
+   }
+  },
+  {
+   "name": "墨点",
+   "trait": "安静看绘本",
+   "kind": 2,
+   "height": 0.541,
+   "speed": 0.867,
+   "start": "books",
+   "favorite": [
+    "books",
+    "study",
+    "notes",
+    "quiet",
+    "tea",
+    "rug"
+   ],
+   "hobby": "read",
+   "initiative": 0.55,
+   "interval": [
+    81,
+    146
+   ],
+   "traits": {
+    "mood": 74,
+    "energy": 81,
+    "fullness": 82,
+    "toilet": 16,
+    "boredom": 17.5,
+    "loneliness": 17,
+    "security": 79,
+    "mischief": 14,
+    "curiosity": 88,
+    "maternal": 61,
+    "owner_affection": 69,
+    "childlike": 0,
+    "stress": 14
+   }
+  },
+  {
+   "name": "豆包",
+   "trait": "好胜又讲义气",
+   "kind": 1,
+   "height": 0.52,
+   "speed": 1.087,
+   "start": "play",
+   "favorite": [
+    "play",
+    "screen",
+    "gamehall",
+    "toys",
+    "whale",
+    "watch"
+   ],
+   "hobby": "game",
+   "initiative": 1.14,
+   "interval": [
+    37,
+    90
+   ],
+   "traits": {
+    "mood": 87,
+    "energy": 88,
+    "fullness": 71,
+    "toilet": 23,
+    "boredom": 33.88,
+    "loneliness": 36,
+    "security": 93,
+    "mischief": 81,
+    "curiosity": 68,
+    "maternal": 35,
+    "owner_affection": 91,
+    "childlike": 0,
+    "stress": 12
+   }
+  },
+  {
+   "name": "软糖",
+   "trait": "见人就撒娇",
+   "kind": 0,
+   "height": 0.492,
+   "speed": 1.061,
+   "start": "watch",
+   "favorite": [
+    "watch",
+    "cushion",
+    "tea",
+    "rug",
+    "mirror",
+    "nurse"
+   ],
+   "hobby": "sit",
+   "initiative": 1,
+   "interval": [
+    48,
+    103
+   ],
+   "traits": {
+    "mood": 76,
+    "energy": 95,
+    "fullness": 52,
+    "toilet": 30,
+    "boredom": 29.98,
+    "loneliness": 55,
+    "security": 66,
+    "mischief": 61,
+    "curiosity": 70,
+    "maternal": 68,
+    "owner_affection": 99,
+    "childlike": 0,
+    "stress": 16
+   }
+  },
+  {
+   "name": "水滴",
+   "trait": "喜欢听雨声",
+   "kind": 3,
+   "height": 0.357,
+   "speed": 0.818,
+   "start": "bench",
+   "favorite": [
+    "bench",
+    "window",
+    "stars",
+    "rug",
+    "quietplay",
+    "small"
+   ],
+   "hobby": "window",
+   "initiative": 0.66,
+   "interval": [
+    72,
+    135
+   ],
+   "traits": {
+    "mood": 89,
+    "energy": 78,
+    "fullness": 79,
+    "toilet": 37,
+    "boredom": 20.62,
+    "loneliness": 24,
+    "security": 62,
+    "mischief": 23,
+    "curiosity": 81,
+    "maternal": 0,
+    "owner_affection": 84,
+    "childlike": 87,
+    "stress": 16
+   }
+  },
+  {
+   "name": "柚柚",
+   "trait": "爱解谜探路",
+   "kind": 2,
+   "height": 0.601,
+   "speed": 1.126,
+   "start": "mirror",
+   "favorite": [
+    "mirror",
+    "screen",
+    "read",
+    "toys",
+    "landing",
+    "corridor"
+   ],
+   "hobby": "game",
+   "initiative": 1.09,
+   "interval": [
+    41,
+    94
+   ],
+   "traits": {
+    "mood": 78,
+    "energy": 85,
+    "fullness": 43,
+    "toilet": 18,
+    "boredom": 32.58,
+    "loneliness": 11,
+    "security": 87,
+    "mischief": 69,
+    "curiosity": 97,
+    "maternal": 43,
+    "owner_affection": 83,
+    "childlike": 0,
+    "stress": 13
+   }
+  },
+  {
+   "name": "棉花",
+   "trait": "温柔护伙伴",
+   "kind": 0,
+   "height": 0.628,
+   "speed": 0.894,
+   "start": "rug",
+   "favorite": [
+    "rug",
+    "bench",
+    "quietplay",
+    "nurse",
+    "cushion",
+    "tea"
+   ],
+   "hobby": "care",
+   "initiative": 0.76,
+   "interval": [
+    65,
+    125
+   ],
+   "traits": {
+    "mood": 67,
+    "energy": 92,
+    "fullness": 72,
+    "toilet": 25,
+    "boredom": 23.48,
+    "loneliness": 17,
+    "security": 94,
+    "mischief": 18,
+    "curiosity": 54,
+    "maternal": 95,
+    "owner_affection": 95,
+    "childlike": 0,
+    "stress": 12
+   }
+  },
+  {
+   "name": "月饼",
+   "trait": "爱打盹看月亮",
+   "kind": 1,
+   "height": 0.596,
+   "speed": 0.809,
+   "start": "bed4",
+   "favorite": [
+    "bed4",
+    "sleepy",
+    "tea",
+    "window",
+    "bench",
+    "small"
+   ],
+   "hobby": "sleep",
+   "initiative": 0.61,
+   "interval": [
+    76,
+    140
+   ],
+   "traits": {
+    "mood": 80,
+    "energy": 49,
+    "fullness": 80,
+    "toilet": 32,
+    "boredom": 19.32,
+    "loneliness": 33,
+    "security": 83,
+    "mischief": 29,
+    "curiosity": 57,
+    "maternal": 56,
+    "owner_affection": 75,
+    "childlike": 0,
+    "stress": 13
+   }
+  }
+ ]
+}

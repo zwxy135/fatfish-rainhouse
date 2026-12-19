@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.gd text eol=lf
+*.gdshader text eol=lf
+*.gdshaderinc text eol=lf
+*.tscn text eol=lf
+*.godot text eol=lf
+*.json text eol=lf
+*.cpp text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.cmd text eol=crlf
+*.files text eol=lf
+*.dat binary
+*.texdata binary
+*.png binary

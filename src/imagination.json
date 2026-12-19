@@ -1,0 +1,941 @@
+{
+ "cast": [
+  {
+   "likes": [
+    "star",
+    "swing",
+    "kite"
+   ],
+   "heroes": [
+    [
+     "纸飞机领航员",
+     "a plump blue sparrow pilot in a tiny folded paper airplane"
+    ],
+    [
+     "弹跳小夜灯",
+     "a yellow egg-shaped lantern with tiny red spring boots"
+    ]
+   ],
+   "action": [
+    "飞驰",
+    "dashing along a swooping dotted path"
+   ],
+   "style": [
+    "蜡笔涂鸦",
+    "spirited children's wax crayon drawing with chunky broken lines"
+   ]
+  },
+  {
+   "likes": [
+    "bun",
+    "seed",
+    "kettle"
+   ],
+   "heroes": [
+    [
+     "包子小船",
+     "a smiling round steamed bun sailboat sharing its deck with a tiny dumpling"
+    ],
+    [
+     "鲸鱼茶壶",
+     "a round blue whale-shaped teapot carrying two little teacups on its back"
+    ]
+   ],
+   "action": [
+    "分给大家",
+    "scattering tiny golden crumbs to share"
+   ],
+   "style": [
+    "厚涂水粉",
+    "rounded gouache shapes with creamy thick paint"
+   ]
+  },
+  {
+   "likes": [
+    "page",
+    "blanket",
+    "sprout"
+   ],
+   "heroes": [
+    [
+     "书签里的蓝鲸",
+     "a little blue whale carrying a long ribbon bookmark"
+    ],
+    [
+     "照料花苗的小兔",
+     "a white lop-eared rabbit carrying a small watering can"
+    ]
+   ],
+   "action": [
+    "轻轻守着",
+    "tending two tiny sleeping seedlings"
+   ],
+   "style": [
+    "透明水彩",
+    "delicate transparent watercolor storybook painting with fine pencil contours"
+   ]
+  },
+  {
+   "likes": [
+    "blanket",
+    "bell",
+    "drop"
+   ],
+   "heroes": [
+    [
+     "躲在口袋的糯米团",
+     "a tiny rice puff chick peeking from a knitted pocket"
+    ],
+    [
+     "抱着棉花的小贝壳",
+     "a little pearl shell wrapped in a blanket"
+    ]
+   ],
+   "action": [
+    "贴贴",
+    "nestling next to a much larger soft fluffy shape"
+   ],
+   "style": [
+    "指尖蘸画",
+    "very simple finger-paint dabs on cotton paper, big wobbly silhouettes"
+   ]
+  },
+  {
+   "likes": [
+    "cloud",
+    "moon",
+    "page"
+   ],
+   "heroes": [
+    [
+     "观察风的小猫",
+     "a small indigo kitten with a ribbon weather vane"
+    ],
+    [
+     "雨滴观察员",
+     "an attentive snail with a clear glass magnifying lens"
+    ]
+   ],
+   "action": [
+    "静静发现",
+    "discovering a tiny reflection upside down in a round bead"
+   ],
+   "style": [
+    "彩铅日记",
+    "careful colored-pencil drawing with soft cross hatching and quiet details"
+   ]
+  },
+  {
+   "likes": [
+    "seed",
+    "bun",
+    "spoon"
+   ],
+   "heroes": [
+    [
+     "芝麻包子店",
+     "a warm round steamed bun cottage topped with sesame seeds"
+    ],
+    [
+     "星星奶泡杯",
+     "a big sky-blue enamel cup with a star-shaped milk foam cap"
+    ]
+   ],
+   "action": [
+    "留出一份",
+    "leaving a tiny plate of treats for a friend"
+   ],
+   "style": [
+    "软粉彩",
+    "warm oil pastels, soft rounded edges and floury paper texture"
+   ]
+  },
+  {
+   "likes": [
+    "star",
+    "lens",
+    "sail"
+   ],
+   "heroes": [
+    [
+     "星象小帆船",
+     "a walnut-shell sailboat with tiny constellations on its sails"
+    ],
+    [
+     "放大镜天文台",
+     "a small brass telescope house perched on a silver crescent"
+    ]
+   ],
+   "action": [
+    "画出航线",
+    "tracing a dotted route between five scattered stars"
+   ],
+   "style": [
+    "蓝晒星图",
+    "delicate cyanotype and pale gold gouache, fine constellation dots"
+   ]
+  },
+  {
+   "likes": [
+    "box",
+    "mask",
+    "leaf"
+   ],
+   "heroes": [
+    [
+     "藏猫猫的狐狸",
+     "a small orange fox hiding behind a paper fan"
+    ],
+    [
+     "会跑的纸箱",
+     "a moving cardboard playhouse with little felt paws"
+    ]
+   ],
+   "action": [
+    "捉迷藏",
+    "peeking out, leaving little zigzag tracks"
+   ],
+   "style": [
+    "拼纸画",
+    "layered hand-cut colored paper collage with irregular scissor edges"
+   ]
+  },
+  {
+   "likes": [
+    "nest",
+    "bell",
+    "blanket"
+   ],
+   "heroes": [
+    [
+     "口袋小兔",
+     "a very small cotton bunny hiding in a large mitten"
+    ],
+    [
+     "小鸭和围巾",
+     "a duckling looking through a scarf loop"
+    ]
+   ],
+   "action": [
+    "跟紧了",
+    "following a row of friendly footprints"
+   ],
+   "style": [
+    "海绵印画",
+    "rounded sponge-stamped baby drawing with two or three big shapes"
+   ]
+  },
+  {
+   "likes": [
+    "tile",
+    "window",
+    "page"
+   ],
+   "heroes": [
+    [
+     "抽屉城堡",
+     "a tidy tower made of stacked blue and white ceramic drawers"
+    ],
+    [
+     "方格小花园",
+     "a small geometric glasshouse filled with neat potted seedlings"
+    ]
+   ],
+   "action": [
+    "排排坐",
+    "arranging small treasures into a careful color sequence"
+   ],
+   "style": [
+    "细线淡彩",
+    "precise pale ink lines and watercolor washes, satisfying ordered shapes"
+   ]
+  },
+  {
+   "likes": [
+    "nest",
+    "moon",
+    "lamp"
+   ],
+   "heroes": [
+    [
+     "汤圆摇篮",
+     "a white dumpling rocking a little walnut cradle"
+    ],
+    [
+     "提灯的小熊",
+     "a gentle golden bear holding a flower-shaped lamp"
+    ]
+   ],
+   "action": [
+    "哄睡",
+    "gently comforting two miniature sleeping chicks"
+   ],
+   "style": [
+    "毛毡拼贴",
+    "soft wool felt applique on linen, stitched circular edges"
+   ]
+  },
+  {
+   "likes": [
+    "whale",
+    "shell",
+    "wave"
+   ],
+   "heroes": [
+    [
+     "大鲸鱼和小贝壳",
+     "an enormous friendly sky-blue whale balancing a tiny seashell on its nose"
+    ],
+    [
+     "尾巴小潜艇",
+     "a chubby toy yellow submarine with a blue whale tail"
+    ]
+   ],
+   "action": [
+    "追上了",
+    "chasing a string of three soap bubbles"
+   ],
+   "style": [
+    "手印蓝鲸",
+    "naive handprint art with big blue brush daubs on cream paper"
+   ]
+  },
+  {
+   "likes": [
+    "spoon",
+    "bun",
+    "breeze"
+   ],
+   "heroes": [
+    [
+     "点心厨师",
+     "a little squirrel baker in a flour-dusted apron"
+    ],
+    [
+     "搅云的木勺",
+     "a giant wooden spoon with a miniature red robin perched on it"
+    ]
+   ],
+   "action": [
+    "闻闻香气",
+    "curling fragrant ribbons of steam into flower shapes"
+   ],
+   "style": [
+    "彩墨速写",
+    "sunny loose ink and gouache food illustration"
+   ]
+  },
+  {
+   "likes": [
+    "page",
+    "ink",
+    "lens"
+   ],
+   "heroes": [
+    [
+     "墨点蓝鲸",
+     "a very small whale-shaped ink drop with a fountain pen tail"
+    ],
+    [
+     "书脊上的蜗牛",
+     "a patient snail carrying a folded book as a shell"
+    ]
+   ],
+   "action": [
+    "留白",
+    "leaving one playful trail of tiny ink dots"
+   ],
+   "style": [
+    "水墨留白",
+    "quiet indigo ink wash with abundant negative space, textured dry brush"
+   ]
+  },
+  {
+   "likes": [
+    "game",
+    "tile",
+    "star"
+   ],
+   "heroes": [
+    [
+     "双人宇宙赛",
+     "two tiny racing rockets, one round and one triangular"
+    ],
+    [
+     "豆子队长",
+     "a cheerful red bean pilot riding a toy comet"
+    ]
+   ],
+   "action": [
+    "一起冲线",
+    "racing side by side toward a little checkered flag"
+   ],
+   "style": [
+    "色块海报",
+    "bold block-print colors with playful graphic silhouettes"
+   ]
+  },
+  {
+   "likes": [
+    "ribbon",
+    "bell",
+    "lamp"
+   ],
+   "heroes": [
+    [
+     "抱抱云朵",
+     "two fluffy clouds tied together by a coral ribbon"
+    ],
+    [
+     "棉花糖信使",
+     "a pink sugar-glider delivering a heart-shaped parcel"
+    ]
+   ],
+   "action": [
+    "蹭一蹭",
+    "gently squeezing into a shared cozy embrace"
+   ],
+   "style": [
+    "糖果油画棒",
+    "sugary oil pastel drawing with glowing rubbed edges"
+   ]
+  },
+  {
+   "likes": [
+    "drop",
+    "wave",
+    "bell"
+   ],
+   "heroes": [
+    [
+     "小水滴的伞",
+     "a round smiling raindrop under a leaf umbrella"
+    ],
+    [
+     "雨点敲小碗",
+     "two bright little beads of rain dancing on a bowl"
+    ]
+   ],
+   "action": [
+    "听见了",
+    "making soft expanding rings in a puddle"
+   ],
+   "style": [
+    "湿画法",
+    "wet-on-wet watercolor circles with tiny irregular splashes"
+   ]
+  },
+  {
+   "likes": [
+    "key",
+    "game",
+    "lens"
+   ],
+   "heroes": [
+    [
+     "钥匙小鹿",
+     "a fawn with two tiny brass keys for antlers"
+    ],
+    [
+     "迷宫探险队",
+     "a winding toy labyrinth carried by a friendly beetle"
+    ]
+   ],
+   "action": [
+    "找线索",
+    "following a winding trail to a tiny secret door"
+   ],
+   "style": [
+    "地图彩绘",
+    "hand-drawn adventure map shapes in gouache and warm ink"
+   ]
+  },
+  {
+   "likes": [
+    "blanket",
+    "nest",
+    "sprout"
+   ],
+   "heroes": [
+    [
+     "棉花小屋",
+     "a little cottage made of a cotton boll with two glowing windows"
+    ],
+    [
+     "软软的雨篷",
+     "a plush sheep with an enormous umbrella"
+    ]
+   ],
+   "action": [
+    "分你一半",
+    "sheltering a little family of birds underneath"
+   ],
+   "style": [
+    "绒线拼画",
+    "hand-stitched textile collage with soft embroidered edges"
+   ]
+  },
+  {
+   "likes": [
+    "moon",
+    "cloud",
+    "nest"
+   ],
+   "heroes": [
+    [
+     "月饼小床",
+     "a tiny round mooncake bed with a sleepy kitten"
+    ],
+    [
+     "月亮的枕头",
+     "a dozing crescent moon hugging a cloud pillow"
+    ]
+   ],
+   "action": [
+    "慢慢入梦",
+    "drifting on a trail of small sleepy golden sparks"
+   ],
+   "style": [
+    "夜色粉画",
+    "dreamy chalk pastel on dark paper with dusty luminous highlights"
+   ]
+  }
+ ],
+ "motifs": {
+  "star": {
+   "cn": "星光",
+   "en": "golden points of light",
+   "edges": [
+    "lens",
+    "seed",
+    "game",
+    "moon",
+    "lamp"
+   ],
+   "place": [
+    "坠星草地",
+    "a dark grassy meadow studded with fallen stars"
+   ]
+  },
+  "swing": {
+   "cn": "秋千",
+   "en": "a timber swing",
+   "edges": [
+    "ribbon",
+    "sail",
+    "nest",
+    "breeze"
+   ],
+   "place": [
+    "云端乐园",
+    "a suspended playground over cotton clouds"
+   ]
+  },
+  "kite": {
+   "cn": "风筝",
+   "en": "a diamond kite",
+   "edges": [
+    "breeze",
+    "sail",
+    "ribbon",
+    "page"
+   ],
+   "place": [
+    "风筝山坡",
+    "a breezy hill with a single kite on a long string"
+   ]
+  },
+  "bun": {
+   "cn": "热包子",
+   "en": "a warm steamed bun",
+   "edges": [
+    "moon",
+    "kettle",
+    "cloud",
+    "nest"
+   ],
+   "place": [
+    "蒸笼小岛",
+    "a bamboo steamer island in a gentle mist"
+   ]
+  },
+  "seed": {
+   "cn": "芝麻点",
+   "en": "little sesame seeds",
+   "edges": [
+    "bun",
+    "sprout",
+    "ink",
+    "star"
+   ],
+   "place": [
+    "芝麻原野",
+    "a field of tiny golden sesame seed hills"
+   ]
+  },
+  "kettle": {
+   "cn": "茶壶",
+   "en": "a ceramic teapot",
+   "edges": [
+    "breeze",
+    "spoon",
+    "wave",
+    "cloud"
+   ],
+   "place": [
+    "茶壶海湾",
+    "a curved bay in the shape of a teapot"
+   ]
+  },
+  "page": {
+   "cn": "书页",
+   "en": "a curved book page",
+   "edges": [
+    "kite",
+    "sail",
+    "leaf",
+    "ink"
+   ],
+   "place": [
+    "纸页山谷",
+    "a valley formed by folded book pages"
+   ]
+  },
+  "blanket": {
+   "cn": "毛毯",
+   "en": "a folded blanket",
+   "edges": [
+    "nest",
+    "cloud",
+    "ribbon",
+    "box"
+   ],
+   "place": [
+    "被窝山丘",
+    "rolling hills made of patchwork quilts"
+   ]
+  },
+  "sprout": {
+   "cn": "嫩芽",
+   "en": "a tiny sprout",
+   "edges": [
+    "seed",
+    "leaf",
+    "drop",
+    "spoon"
+   ],
+   "place": [
+    "新芽花园",
+    "a garden of enormous baby sprouts"
+   ]
+  },
+  "bell": {
+   "cn": "小铃铛",
+   "en": "a tiny round bell",
+   "edges": [
+    "wave",
+    "drop",
+    "lamp",
+    "shell"
+   ],
+   "place": [
+    "铃铛树",
+    "a quiet orchard with tiny bells growing on branches"
+   ]
+  },
+  "drop": {
+   "cn": "雨滴",
+   "en": "a raindrop",
+   "edges": [
+    "wave",
+    "lens",
+    "bell",
+    "seed"
+   ],
+   "place": [
+    "雨后的池塘",
+    "a little pond after rain"
+   ]
+  },
+  "cloud": {
+   "cn": "云团",
+   "en": "a soft cloud",
+   "edges": [
+    "bun",
+    "blanket",
+    "breeze",
+    "whale"
+   ],
+   "place": [
+    "云朵海",
+    "a sea of soft rounded cream clouds"
+   ]
+  },
+  "moon": {
+   "cn": "弯月",
+   "en": "a crescent moon",
+   "edges": [
+    "sail",
+    "bun",
+    "bell",
+    "star"
+   ],
+   "place": [
+    "月亮港",
+    "a little harbor beneath an oversized crescent moon"
+   ]
+  },
+  "lens": {
+   "cn": "透镜",
+   "en": "a circular lens",
+   "edges": [
+    "star",
+    "window",
+    "moon",
+    "drop"
+   ],
+   "place": [
+    "玻璃珠星球",
+    "a round world inside a single glass marble"
+   ]
+  },
+  "sail": {
+   "cn": "帆影",
+   "en": "a triangular sail",
+   "edges": [
+    "wave",
+    "whale",
+    "moon",
+    "kite"
+   ],
+   "place": [
+    "纸帆港口",
+    "a toy harbor with folded-paper sails"
+   ]
+  },
+  "box": {
+   "cn": "纸箱",
+   "en": "an open cardboard box",
+   "edges": [
+    "mask",
+    "key",
+    "tile",
+    "nest"
+   ],
+   "place": [
+    "纸箱王国",
+    "a tiny city built from cut cardboard boxes"
+   ]
+  },
+  "mask": {
+   "cn": "小面具",
+   "en": "a folded paper mask",
+   "edges": [
+    "leaf",
+    "box",
+    "game",
+    "kite"
+   ],
+   "place": [
+    "森林舞会",
+    "a woodland masquerade of folded paper leaves"
+   ]
+  },
+  "leaf": {
+   "cn": "叶片",
+   "en": "a broad leaf",
+   "edges": [
+    "sprout",
+    "sail",
+    "breeze",
+    "drop"
+   ],
+   "place": [
+    "树叶渡口",
+    "a lakeside landing with a giant floating leaf"
+   ]
+  },
+  "nest": {
+   "cn": "鸟窝",
+   "en": "a soft round nest",
+   "edges": [
+    "blanket",
+    "shell",
+    "moon",
+    "lamp"
+   ],
+   "place": [
+    "树梢小家",
+    "a huge cosy nest high in the branches"
+   ]
+  },
+  "tile": {
+   "cn": "彩砖",
+   "en": "a square color tile",
+   "edges": [
+    "game",
+    "window",
+    "box",
+    "page"
+   ],
+   "place": [
+    "方格小镇",
+    "a mosaic village of colored ceramic tiles"
+   ]
+  },
+  "window": {
+   "cn": "玻璃窗",
+   "en": "a square window",
+   "edges": [
+    "drop",
+    "tile",
+    "lens",
+    "lamp"
+   ],
+   "place": [
+    "窗中花园",
+    "a bright little greenhouse reflecting the sky"
+   ]
+  },
+  "lamp": {
+   "cn": "小夜灯",
+   "en": "a bedside light",
+   "edges": [
+    "star",
+    "bell",
+    "window",
+    "nest"
+   ],
+   "place": [
+    "灯笼巷",
+    "a winding lane of glowing paper lanterns"
+   ]
+  },
+  "whale": {
+   "cn": "蓝鲸",
+   "en": "a little blue whale",
+   "edges": [
+    "sail",
+    "shell",
+    "wave",
+    "cloud"
+   ],
+   "place": [
+    "蓝鲸岛",
+    "a peaceful island shaped like a resting blue whale"
+   ]
+  },
+  "shell": {
+   "cn": "贝壳",
+   "en": "a scalloped shell",
+   "edges": [
+    "wave",
+    "spoon",
+    "whale",
+    "bell"
+   ],
+   "place": [
+    "贝壳海滩",
+    "a rosy beach on the inside of a seashell"
+   ]
+  },
+  "wave": {
+   "cn": "涟漪",
+   "en": "rings on water",
+   "edges": [
+    "drop",
+    "whale",
+    "breeze",
+    "shell"
+   ],
+   "place": [
+    "波纹湖",
+    "a shallow lake of rippling concentric rings"
+   ]
+  },
+  "spoon": {
+   "cn": "木勺",
+   "en": "a wooden spoon",
+   "edges": [
+    "kettle",
+    "shell",
+    "sail",
+    "bun"
+   ],
+   "place": [
+    "甜点溪",
+    "a winding stream crossed by a wooden spoon bridge"
+   ]
+  },
+  "breeze": {
+   "cn": "微风",
+   "en": "a curling breeze",
+   "edges": [
+    "cloud",
+    "kite",
+    "ribbon",
+    "swing"
+   ],
+   "place": [
+    "有风的田野",
+    "a field with ribbons of wind among the tall grasses"
+   ]
+  },
+  "ink": {
+   "cn": "墨点",
+   "en": "a drop of ink",
+   "edges": [
+    "page",
+    "seed",
+    "drop",
+    "lens"
+   ],
+   "place": [
+    "墨水河",
+    "a winding river of indigo ink on speckled paper"
+   ]
+  },
+  "game": {
+   "cn": "星空游戏",
+   "en": "a starry arcade",
+   "edges": [
+    "tile",
+    "key",
+    "star",
+    "mask"
+   ],
+   "place": [
+    "积木星空",
+    "a playful night sky of floating toy blocks"
+   ]
+  },
+  "ribbon": {
+   "cn": "蝴蝶结",
+   "en": "a loop of ribbon",
+   "edges": [
+    "kite",
+    "swing",
+    "bell",
+    "blanket"
+   ],
+   "place": [
+    "缎带桥",
+    "a curling satin bridge over a blue stream"
+   ]
+  },
+  "key": {
+   "cn": "钥匙",
+   "en": "a brass key",
+   "edges": [
+    "game",
+    "window",
+    "box",
+    "lens"
+   ],
+   "place": [
+    "秘密花园",
+    "a small walled garden with one gold keyhole arch"
+   ]
+  }
+ }
+}
